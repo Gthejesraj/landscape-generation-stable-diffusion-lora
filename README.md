@@ -17,7 +17,7 @@ The notebook prepares a landscape dataset, creates train/validation/test splits,
 
 ## Results
 
-The notebook output shows a dataset split of 1,600 training images, 200 validation images, and 200 test images. Training reached a best validation loss of approximately `0.1125` before early stopping.
+The recorded lab run used a dataset split of 1,600 training images, 200 validation images, and 200 test images. Training reached a best validation loss of approximately `0.1125` before early stopping.
 
 ## Project Structure
 
