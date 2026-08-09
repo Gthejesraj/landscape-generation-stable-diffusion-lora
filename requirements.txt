@@ -1,0 +1,12 @@
+numpy
+matplotlib
+Pillow
+tqdm
+torch
+torchvision
+datasets
+transformers
+diffusers
+peft
+torchmetrics
+jupyter
